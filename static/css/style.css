@@ -91,3 +91,11 @@ th {
     background-color: #e5f0fa;
     border-radius: 4px;
 }
+
+.eliminar {
+    background-color: #c0392b;
+}
+
+.eliminar:hover {
+    background-color: #922b21;
+}
